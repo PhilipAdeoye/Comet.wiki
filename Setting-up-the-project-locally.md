@@ -41,21 +41,19 @@ Download and install MAMP. It may download MAMP Pro as well, but the Pro part is
 
 Open MAMP
 
-![MAMP Start Page](https://github.com/PhilipAdeoye/volunteer_clinic_platform/blob/master/www/img/mamp_start.PNG)
+![MAMP Start Page](images/mamp_start_windows.png)
 
 #### Step 3
 
-Select Preferences and set the Apache and MySQL port numbers, or leave the defaults. As shown on Windows:
+Select Preferences and set the Apache and MySQL port numbers, or leave the defaults.
 
-![MAMP Ports Preferences](https://github.com/PhilipAdeoye/volunteer_clinic_platform/blob/master/www/img/mamp_ports.PNG)
+![Port Settings as shown on Windows](images/mamp_ports_windows.png)
+![Port Settings as shown on Mac](images/mamp_ports_mac.png)
 
-Set the PHP Version to at most version **7.0.x** The rationale for using PHP 7.0 is that we don't have control over what PHP version the public server we eventually deploy to is running, and using PHP 7.0 locally is a generally safe bet that any code we write will run out there. Eventually, the code will need to be upgraded as PHP versions and installations get older.
+Set the Apache Document Root preferences, or leave the defaults.
 
-![MAMP PHP Version](https://github.com/PhilipAdeoye/volunteer_clinic_platform/blob/iusoc-kellie/images/mamp_php.PNG)
-
-Set the Apache Document Root preferences, or leave the defaults. As shown on Windows:
-
-![MAMP Document Root Preferences](https://github.com/PhilipAdeoye/volunteer_clinic_platform/blob/master/www/img/mamp_server.PNG)
+![Document Root Preferences Settings as shown on Windows](images/mamp_server_windows.png)
+![Document Root Preferences Settings as shown on Mac](images/mamp_server_mac.png)
 
 Into this folder is where you will put the code you pull from this Github repository. Basically, this folder equates to localhost.
 
