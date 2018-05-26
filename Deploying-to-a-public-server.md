@@ -6,13 +6,13 @@ When deploying the application to a public server for the very first time, the f
 
 1. In the `.htaccess` file at the root of the project (at the same level as the `index.php` file), after copying the file to the server, edit the line that reads `SetEnv CI_ENV development` to `SetEnv CI_ENV production`. This sets the `$_SERVER["CI_ENV"]` environment variable to production settings and disables error reporting to the client (or web browser) and reduces security vulnerabilities. See `index.php` for more details.
 
-2. [Configure `config.php` and `database.php`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Deploying-to-a-public-server#configuring-configphp-and-databasephp)
+1. [Configure `config.php` and `database.php`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Deploying-to-a-public-server#configuring-configphp-and-databasephp)
 
-## Every Other Time
+## Subsequent Deployments
 
 1. Ensure that the `CI_ENV` environment variable is set to `production` in the `.htaccess` file in the project's root folder on the server.
 
-2. Ensure that the `config.php` and `database.php` files are properly configured.
+1. Ensure that the `config.php` and `database.php` files are properly configured.
 
 ## Configuring config.php and database.php
 
@@ -44,3 +44,14 @@ Four properties of the `$db['default']` associative array should be set based on
     'username' => 'vcp',
     'password' => 'lorem ipsum edit fixie hipster',
     'database' => 'vcp_db',
+
+
+## VERY IMPORTANT NOTE
+
+If deploying to some environments e.g. AMI Linux on Amazon AWS, the `.htaccess` file is ignored by default. In such cases, delete the file and in `index.php`, replace 
+
+`define('ENVIRONMENT', isset($_SERVER['CI_ENV']) ? $_SERVER['CI_ENV'] : 'development');` 
+
+with 
+
+`define('ENVIRONMENT', 'production');` 
