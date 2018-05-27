@@ -1,4 +1,4 @@
-VCP makes use of several scheduled jobs to notify users as well as perform maintenance tasks.
+Comet makes use of several scheduled jobs to notify users as well as perform maintenance tasks.
 
 To add, maintain, or delete a scheduled task, you need to:
 

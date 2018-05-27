@@ -11,23 +11,23 @@ In the `config.php` file, which holds configuration data for Code Igniter, you w
 
 Assuming that your Apache port number is `8888`, set:
 
-    $config["base_url"] = 'http://localhost:8888/vcp/index.php/';
-    $config["base_uri"] = 'http://localhost:8888/vcp/';
+    $config["base_url"] = 'http://localhost:8888/Comet/index.php/';
+    $config["base_uri"] = 'http://localhost:8888/Comet/';
 
-    $config['clinic_name_abbr'] = 'VCP';
-    $config['clinic_name'] = 'Volunteer Clinic Platform';
+    $config['clinic_name_abbr'] = 'Comet';
+    $config['clinic_name'] = 'Comet';
 
 Now, set `$config["cookie_secure"] = FALSE`. We want this to be `FALSE` because when running locally, we only have insecure **http**. If set to TRUE, we would not be able to set cookies (and logins would consequently not work).
 
 ### database.php
 In the `database.php` file, which holds configuration data for connecting to a MySQL database instance, you'll need to edit the `$db["default"]` associative array. To effectively do this, you'll need to know the port number your MySQL instance is running on (default on Windows: `3306`, and Mac: `8889`), its username, and password.
 
-Assuming that your MySQL port number is `8889`, user is `root`, and password is `root`, and the database name is `vcp_db` set:
+Assuming that your MySQL port number is `8889`, user is `root`, and password is `root`, and the database name is `comet_db` set:
 
     "hostname" => "localhost:8889",
     "user" => "root",
     "password" => "root",
-    "database" => "vcp_db",
+    "database" => "comet_db",
 
 ## Environment Setup
 
@@ -65,13 +65,13 @@ You are welcome to use any MySQL client to manage your database. MySQL Workbench
 Connect to your MySQL instance via your client
 
 #### Step 2
-Create a new database named `vcp_db`
+Create a new database named `comet_db`
 
 #### Step 3
-Run the query in the `vcp_db.sql` file. You can do this as an import.
+Run the query in the `comet_db.sql` file. You can do this as an import.
 
 #### Step 4
-Check to see that the tables were created and that the table names are the correct case (lowercase, uppercase, mixed case, etc). The database created from `vcp_db.sql` will contain no data, only its structure. To get a populated database, export **`vcp_db`** from the COMET server
+Check to see that the tables were created and that the table names are the correct case (lowercase, uppercase, mixed case, etc). The database created from `comet_db.sql` will contain no data, only its structure. To get a populated database, export **`comet_db`** from the COMET server
 
 If the table names are all lower case when they shouldn't be (which tends to happen on Windows), locate your MySQL configuration file: `my.ini`. 
 Depending on how you installed MySQL, it may be in a multitude of folders. You can just search your local file system for it. On MAMP installations, it's usually located in `C:\MAMP\conf\mysql`.
@@ -83,4 +83,4 @@ In `my.ini` under the `[mysqld]` header, add (or edit) the following entry:
 On XAMPP installations, you might need to set the value = `2`.
 
 Save the `my.ini` file.
-If you needed to make this change, delete the `vcp_db` database and repeat steps 2 to 4.
+If you needed to make this change, delete the `comet_db` database and repeat steps 2 to 4.

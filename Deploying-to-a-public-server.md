@@ -6,7 +6,7 @@ When deploying the application to a public server for the very first time, the f
 
 1. In the `.htaccess` file at the root of the project (at the same level as the `index.php` file), after copying the file to the server, edit the line that reads `SetEnv CI_ENV development` to `SetEnv CI_ENV production`. This sets the `$_SERVER["CI_ENV"]` environment variable to production settings and disables error reporting to the client (or web browser) and reduces security vulnerabilities. See `index.php` for more details.
 
-1. [Configure `config.php` and `database.php`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Deploying-to-a-public-server#configuring-configphp-and-databasephp)
+1. [Configure `config.php` and `database.php`](https://github.com/PhilipAdeoye/Comet/wiki/Deploying-to-a-public-server#configuring-configphp-and-databasephp)
 
 ## Subsequent Deployments
 
@@ -20,16 +20,16 @@ In the `application/config/` folder are `config.php.default` and `database.php.d
 
 ### config.php
 The variables `$config['base_url']`, `$config['base_uri']`, `$config['clinic_name_abbr']`, `$config['clinic_name']`, `$config['email_sent_from_address']`, `$config['email_sent_from_name']`, and `$config['log_threshold']` should be set.
-For example, if the site is https://vcp.org, and this is just an example, then
+For example, if the site is https://comet.org, and this is just an example, then
 
-    $config['base_url'] = 'https://vcp.org/index.php/';
-    $config['base_uri'] = 'https://vcp.org/';
+    $config['base_url'] = 'https://comet.org/index.php/';
+    $config['base_uri'] = 'https://comet.org/';
 
-    $config['clinic_name_abbr'] = 'VCP';
-    $config['clinic_name'] = 'Volunteer Clinic Platform';
+    $config['clinic_name_abbr'] = 'Comet';
+    $config['clinic_name'] = 'Comet';
 
-    $config['email_sent_from_address'] = 'no-reply@vcp.org'
-    $config['email_sent_from_name'] = 'Volunteer Clinic Platform';
+    $config['email_sent_from_address'] = 'no-reply@comet.org'
+    $config['email_sent_from_name'] = 'Comet';
 
     $config['log_threshold'] = 1;
 
@@ -38,12 +38,12 @@ Setting the `$config['log_threshold'] = 1` is not absolutely necessary, but it w
 ### database.php
 The following assumes that a database already exists on the server you will be deploying to.
 
-Four properties of the `$db['default']` associative array should be set based on the MySQL database server configuration on that server. For example, if the MySQL instance is running on the default port (3306), the username is `vcp`, the password is `lorem ipsum edit fixie hipster`, and the database name is `vcp_db`, then
+Four properties of the `$db['default']` associative array should be set based on the MySQL database server configuration on that server. For example, if the MySQL instance is running on the default port (3306), the username is `comet`, the password is `lorem ipsum edit fixie hipster`, and the database name is `comet_db`, then
 
     'hostname' => 'localhost',
-    'username' => 'vcp',
+    'username' => 'comet',
     'password' => 'lorem ipsum edit fixie hipster',
-    'database' => 'vcp_db',
+    'database' => 'comet_db',
 
 
 ## VERY IMPORTANT NOTE

@@ -16,11 +16,11 @@ The details of each user are stored in this table. Users can be volunteers or ad
 
 **`first_name`**: The user's first name - also assuming they have one
 
-**`training_level_id`**: A foreign key to the [`training_levels`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Training-Levels-Table) table. This generally indicates a user's level of expertise - whether they're a med student, a physician, a dentist, etc. This training_level_id maps to the `id` column in the training_levels table.
+**`training_level_id`**: A foreign key to the [`training_levels`](https://github.com/PhilipAdeoye/Comet/wiki/Training-Levels-Table) table. This generally indicates a user's level of expertise - whether they're a med student, a physician, a dentist, etc. This training_level_id maps to the `id` column in the training_levels table.
 
-**`partner_id`**: A foreign key to the [`partners`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Partners-Table) table. This indicates the user's affiliation, e.g, belonging to the IU School of Medicine, etc. This partner_id maps to the `id` column in the partners table.
+**`partner_id`**: A foreign key to the [`partners`](https://github.com/PhilipAdeoye/Comet/wiki/Partners-Table) table. This indicates the user's affiliation, e.g, belonging to the IU School of Medicine, etc. This partner_id maps to the `id` column in the partners table.
 
-**`preferred_location_id`**: A foreign key to the [`locations`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Locations-Table) table. This indicates the clinic the user volunteers at. It's also used to limit non-admins to only seeing opportunities at their location.
+**`preferred_location_id`**: A foreign key to the [`locations`](https://github.com/PhilipAdeoye/Comet/wiki/Locations-Table) table. This indicates the clinic the user volunteers at. It's also used to limit non-admins to only seeing opportunities at their location.
 
 **`estimated_graduation_year`**: A four digit number representing the year the user plans to graduate in or graduated in. 
 

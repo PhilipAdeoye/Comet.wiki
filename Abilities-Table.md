@@ -11,8 +11,8 @@ The columns are as follows:
 
 **`id`**: An auto-incrementing integer field that serves as the primary key
 
-**`role_id`**: A foreign key to the [`roles`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Roles-Table) table.
+**`role_id`**: A foreign key to the [`roles`](https://github.com/PhilipAdeoye/Comet/wiki/Roles-Table) table.
 
-**`training_level_id`**: A foreign key to the [`training_levels`](https://github.com/PhilipAdeoye/volunteer_clinic_platform/wiki/Training-Levels-Table) table.
+**`training_level_id`**: A foreign key to the [`training_levels`](https://github.com/PhilipAdeoye/Comet/wiki/Training-Levels-Table) table.
 
 Running a query like `SELECT training_level_id FROM abilities WHERE role_id = 3` will reveal all the training levels that are able to perform role 3.
